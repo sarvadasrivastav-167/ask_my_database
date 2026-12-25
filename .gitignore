@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+venv/
+node_modules/
+frontend/dist/
+
+# Local data, not published
+data/*.csv
+database/*.db
+database/*.db-*
